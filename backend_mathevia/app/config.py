@@ -9,6 +9,11 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass
 
+from dotenv import load_dotenv
+
+# Le fichier .env est ignoré par Git : jamais de mot de passe dans le code.
+load_dotenv()
+
 
 @dataclass(frozen=True)
 class Parametres:
@@ -17,6 +22,10 @@ class Parametres:
     url_base_donnees: str = os.getenv(
         "DATABASE_URL",
         "postgresql+psycopg://postgres:postgres@localhost:5432/autoped_dev",
+    )
+    url_base_donnees_test: str = os.getenv(
+        "TEST_DATABASE_URL",
+        "postgresql+psycopg://postgres:postgres@localhost:5432/plateforme_test",
     )
 
 

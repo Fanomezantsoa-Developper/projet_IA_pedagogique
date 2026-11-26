@@ -9,5 +9,6 @@ psycopg[binary]==3.3.9
 pytest==9.2.0
 httpx==0.28.1
 python-dotenv==1.2.4
+ruff==0.17.6
 
-# Pour le Sprint 2 (champs EmailStr) : email-validator (non nécessaire en S0)
+# Pour le Sprint 2 (champs EmailStr) : email-validator (non nécessaire en S0/S1)
